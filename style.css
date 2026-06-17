@@ -1,5 +1,6 @@
 * {
   box-sizing: border-box;
+
 }
 
 body {
@@ -94,4 +95,75 @@ nav button {
   color: black;
   border-radius: 50px;
   padding: 6px 15px;
+}
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#destinations {
+  display: flex;
+  gap: 16px;
+
+}
+
+#actions {
+  display: flex;
+  gap: 16px;
+}
+#button {
+    display: flex;
+}
+
+#button:hover { 
+    cursor: pointer;
+}
+
+#actions:hover {
+    cursor: pointer;
+}
+
+
+#hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+#trending {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+  margin: 64px 0 0 0;
+}
+
+#headers {
+  gap: 24px;
+}
+
+#subnav {
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+}
+
+.img-placeholder {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.card-footer {
+    justify-content: space-between;
+    display: flex;
 }
